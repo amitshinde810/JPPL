@@ -59,6 +59,7 @@
             jQuery("#<%=ddlPONo.ClientID %>").select2();
             jQuery("#<%=ddlTray.ClientID %>").select2();
             jQuery("#<%=ddlPoFilter.ClientID %>").select2();
+            jQuery("#<%=ddlShipto.ClientID %>").select2();
         });
     </script>
 
@@ -199,6 +200,19 @@
                                                             <asp:AsyncPostBackTrigger ControlID="btnInsert" EventName="Click" />
                                                             <asp:AsyncPostBackTrigger ControlID="dgInvoiceAddDetail" EventName="RowCommand" />
                                                         </Triggers>--%>
+                                                    </asp:UpdatePanel>
+                                                </div>
+                                                
+                                                 <label class="col-md-2 control-label label-sm">
+                                                    <span class="required">*</span> Shipp To
+                                                </label>
+                                                <div class="col-md-3">
+                                                    <asp:UpdatePanel ID="UpdatePanel66" runat="server">
+                                                        <ContentTemplate>
+                                                            <asp:DropDownList ID="ddlShipto" AutoPostBack="true"  
+                                                                CssClass="select2" Width="100%" runat="server" MsgObrigatorio="Customer" TabIndex="1">
+                                                            </asp:DropDownList>
+                                                        </ContentTemplate>
                                                     </asp:UpdatePanel>
                                                 </div>
                                             </div>

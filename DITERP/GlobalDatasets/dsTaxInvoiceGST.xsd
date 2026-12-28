@@ -106,6 +106,19 @@
               <xs:element name="EInvStatus" type="xs:string" minOccurs="0" />
               <xs:element name="EwayBill" type="xs:string" minOccurs="0" />
               <xs:element name="IRN" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_CONTACT" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_ADD1" msdata:Caption="SHIP_P_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_PIN_CODE" msdata:Caption="SHIP_P_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_MOB" msdata:Caption="SHIP_P_CONTACT" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_EMAIL" msdata:Caption="SHIP_P_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_PAN" msdata:Caption="SHIP_P_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_LBT_NO" msdata:Caption="SHIP_P_CONTACT" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_P_GST_NO" msdata:Caption="DataColumn1" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_COUNTRY_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_SM_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIP_CITY_NAME" type="xs:string" minOccurs="0" />
             </xs:sequence>
           </xs:complexType>
         </xs:element>

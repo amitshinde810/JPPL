@@ -132,7 +132,7 @@ public partial class Transactions_ADD_SubContractorInward : System.Web.UI.Page
             }
             else
             {
-                dt = CommonClasses.Execute("SELECT DISTINCT P_CODE,P_NAME FROM PARTY_MASTER,SUPP_PO_MASTER,SUPP_PO_DETAILS WHERE PARTY_MASTER.ES_DELETE=0 AND SPOM_P_CODE=P_CODE AND SPOM_CODE=SPOD_SPOM_CODE AND SUPP_PO_MASTER.ES_DELETE=0 AND SPOM_POST=1 AND SPOM_POTYPE=1   AND  SPOM_CM_COMP_ID='" + Convert.ToInt32(Session["CompanyId"]) + "'    and P_TYPE='2' and P_ACTIVE_IND=1  AND (P_STM_CODE=-2147483647 OR  P_STM_CODE=-2147483646) AND SPOM_PLANT='" + rbtWithAmt.SelectedValue + "'   ORDER BY P_NAME ");
+                dt = CommonClasses.Execute("SELECT DISTINCT P_CODE,P_NAME FROM PARTY_MASTER,SUPP_PO_MASTER,SUPP_PO_DETAILS WHERE PARTY_MASTER.ES_DELETE=0 AND SPOM_P_CODE=P_CODE AND SPOM_CODE=SPOD_SPOM_CODE AND SUPP_PO_MASTER.ES_DELETE=0 AND SPOM_POST=1 AND SPOM_POTYPE=1   AND  SPOM_CM_COMP_ID='" + Convert.ToInt32(Session["CompanyId"]) + "'    and P_TYPE='2' and P_ACTIVE_IND=1  AND (P_STM_CODE=-2147483647 OR  P_STM_CODE=-2147483646)   ORDER BY P_NAME ");
             }
             ddlSupplier.DataSource = dt;
             ddlSupplier.DataTextField = "P_NAME";

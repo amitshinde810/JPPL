@@ -420,6 +420,16 @@ public partial class Masters_ADD_Dashboard : System.Web.UI.Page
             dt = CommonClasses.Execute("   SELECT  STORE_SRNO, STORE_NAME , COUNT(IMD_CODE) AS RECOUNT FROM ISSUE_MASTER,ISSUE_MASTER_DETAIL,USER_STORE_DETAIL,STORE_MASTER where ISSUE_MASTER.IM_CODE=ISSUE_MASTER_DETAIL.IM_CODE AND ISSUE_MASTER.ES_DELETE=0 AND ISSUE_MASTER_DETAIL.IMD_STORE_TYPE=0 AND IM_TRANS_TYPE=1 AND USER_STORE_DETAIL.STORE_CODE=IMD_To_STORE  AND USER_STORE_DETAIL.STORE_CODE=STORE_MASTER.STORE_CODE  AND UM_CODE='" + Convert.ToInt32(Session["UserCode"]) + "' GROUP BY STORE_NAME,STORE_SRNO ORDER BY STORE_SRNO");
             if (dt.Rows.Count == 0)
             {
+                if (!dt.Columns.Contains("STORE_NAME"))
+                {
+                    dt.Columns.Add("STORE_NAME", typeof(string));
+                }
+
+                if (!dt.Columns.Contains("RECOUNT"))
+                {
+                    dt.Columns.Add("RECOUNT", typeof(string));
+                }
+
                 dgActivity_Task.Enabled = false;
                 dt.Rows.Add(dt.NewRow());
                 dgActivity_Task.DataSource = dt;

@@ -240,6 +240,7 @@
                                                     <asp:ListItem Text="AC4CH Alloy*" Value="AC4CH Alloy*" />
                                                     <asp:ListItem Text="KS 1275" Value="KS 1275" />
                                                     <asp:ListItem Text="ADC 12" Value="ADC 12" />
+                                                     <asp:ListItem Text="LM06" Value="LM06" />
                                                 </asp:DropDownList>
                                             </div>
                                         </div>
