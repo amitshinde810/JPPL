@@ -239,14 +239,14 @@ public partial class _Default : System.Web.UI.Page
             try
             {
                 message.To.Add(new MailAddress(txtEmail.Text.Trim()));
-                message.From = new MailAddress("dynamischiterp@gmail.com");
-                message.Subject = "DIT-ERP  || Message From DITERP";
+                message.From = new MailAddress("erp.notify.alerts@gmail.com");
+                message.Subject = "JPPL-ERP  || Message From ERP";
                 message.Body = smsg;
                 message.IsBodyHtml = true;
                 SmtpClient client = new SmtpClient();
                 client.Port = int.Parse("587");
                 client.Host = "smtp.gmail.com";
-                System.Net.NetworkCredential nc = new System.Net.NetworkCredential("dynamischiterp@gmail.com", "ABCD123$$");
+                System.Net.NetworkCredential nc = new System.Net.NetworkCredential("erp.notify.alerts@gmail.com", "cirl donl rebf pvkg");
                 client.UseDefaultCredentials = false;
                 client.Credentials = nc;
                 client.EnableSsl = true;

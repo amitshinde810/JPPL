@@ -45,7 +45,7 @@ public partial class Masters_ADD_Dashboard : System.Web.UI.Page
 
                 if (CommonClasses.ValidRights(int.Parse(((string)ViewState["right"]).Substring(5, 1)), this, "For Print"))
                 {
-                    DateTime dtOpenDate = Convert.ToDateTime(Session["CompanyOpeningDate"]);
+                        DateTime dtOpenDate = Convert.ToDateTime(Session["CompanyOpeningDate"]);
                     DateTime dtCloseDate = Convert.ToDateTime(Session["CompanyClosingDate"]);
                     txtFromDate.Text = dtOpenDate.ToString("dd MMM yyyy");
                     txtToDate.Text = dtCloseDate.ToString("dd MMM yyyy");

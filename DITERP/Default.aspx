@@ -5,7 +5,7 @@
 <!-- BEGIN HEAD -->
 <head>
     <meta charset="utf-8" />
-    <title>DIT ERP</title>
+    <title>ERP</title>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <meta content="" name="description" />
@@ -61,7 +61,7 @@
             <div class="login-form">
                 <div>
                     <center>
-                        Version 4.0</center>
+                        Version 5.0</center>
                 </div>
                 <h3 class="form-title">
                     Login to your account</h3>
